@@ -15,11 +15,14 @@ This is very alpha state.
 	- You can't play all the songs, it crashes on some of them because the RAM is already full loading them
 	- Can't save data for now, it's not supported on Wii U
 	- The game doesn't have any font to load; for some reason I don't understand, text on the Wii U significantly reduces performance
+	- The transition between states it's not displayed correctly as a normal platform
 
 - Adiditions:
 	- Botplay
 	- Added show the confirmation animation on the receptors of the opponent
 	- Modcharts! Read the [Modchart guide](./MODCHARTING.md) for more information
+
+The song ["Electronized" by Sota Fujimori from the album "SYNTHESIZED2"](https://music.youtube.com/watch?v=ARd3nCDoapM) is included; all rights belong to him.
 
 ## How to play
 
